@@ -15,11 +15,11 @@ The studio runs two lines of work under one roof:
 **🛠️ Products**<br/>
 <sub>AI-native software we build and ship ourselves</sub>
 
-- **[ImgCrisp](https://fullspecstudio.com/work/imgcrisp)**: honest WordPress image optimization
+- **[ImgCrisp](https://imgcrisp.io)**: honest WordPress image optimization
 - **[AnswerEng](https://answereng.io)**: what AI answer engines say about your brand
 - **[Crawlspace](https://fullspecstudio.com/work/crawlspace)**: self-hosted SEO platform with an MCP server
-- **[Cue](https://fullspecstudio.com/work/cue)**: voice-first prompt engineering for Mac
-- **[JobMap](https://fullspecstudio.com/work/jobmap)**: a job search, run like a pipeline
+- **[Cue](https://cuespeech.com)**: voice-first prompt engineering for Mac
+- **[JobMap](https://jobmap.careers)**: a job search, run like a pipeline
 - **HIPAA-aware Intake Assistant** _(site coming soon)_
 
 </td>
