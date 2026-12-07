@@ -20,7 +20,7 @@ The studio runs two lines of work under one roof:
 - **[Crawlspace](https://fullspecstudio.com/work/crawlspace)**: self-hosted SEO platform with an MCP server
 - **[Cue](https://cuespeech.com)**: voice-first prompt engineering for Mac
 - **[JobMap](https://jobmap.careers)**: a job search, run like a pipeline
-- **HIPAA-aware Intake Assistant** _(site coming soon)_
+- **[HIPAA-aware Intake Assistant](https://fullspecstudio.com/work/hipaa-intake-assistant)**: after-hours voice intake for behavioral-health clinics
 
 </td>
 <td width="50%" valign="top">
