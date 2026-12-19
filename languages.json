@@ -1,0 +1,248 @@
+{
+  "updated": "2026-12-19",
+  "repos_analyzed": 419,
+  "repos_with_commits": 239,
+  "commits": 8075,
+  "total_lines": 1350141,
+  "languages": [
+    {
+      "name": "TypeScript",
+      "percent": 20.869745577388713,
+      "lines": 317920,
+      "commits": 1454,
+      "percent_by_lines": 23.54717025851374,
+      "percent_by_commits": 17.13725340332835
+    },
+    {
+      "name": "Python",
+      "percent": 17.039857789661156,
+      "lines": 231074,
+      "commits": 1294,
+      "percent_by_lines": 17.114805046287756,
+      "percent_by_commits": 15.559363964075114
+    },
+    {
+      "name": "Go",
+      "percent": 13.672129641213823,
+      "lines": 187912,
+      "commits": 1080,
+      "percent_by_lines": 13.91795375445972,
+      "percent_by_commits": 13.14417332609711
+    },
+    {
+      "name": "PHP",
+      "percent": 12.216487780159136,
+      "lines": 177156,
+      "commits": 954,
+      "percent_by_lines": 13.12129622017256,
+      "percent_by_commits": 10.842808504797427
+    },
+    {
+      "name": "JavaScript",
+      "percent": 8.554150033056336,
+      "lines": 120622,
+      "commits": 985,
+      "percent_by_lines": 8.934029853178298,
+      "percent_by_commits": 9.819575469954156
+    },
+    {
+      "name": "Dart",
+      "percent": 6.2960019463573005,
+      "lines": 103225,
+      "commits": 427,
+      "percent_by_lines": 7.64549776652957,
+      "percent_by_commits": 5.0764545338337035
+    },
+    {
+      "name": "Shell",
+      "percent": 5.888044399346549,
+      "lines": 48373,
+      "commits": 802,
+      "percent_by_lines": 3.5828109804827792,
+      "percent_by_commits": 8.469306397749587
+    },
+    {
+      "name": "HCL",
+      "percent": 4.4455886218004546,
+      "lines": 21081,
+      "commits": 656,
+      "percent_by_lines": 1.5613924767857579,
+      "percent_by_commits": 8.11495791734481
+    },
+    {
+      "name": "Swift",
+      "percent": 2.7433163114851404,
+      "lines": 25540,
+      "commits": 221,
+      "percent_by_lines": 1.8916542790715933,
+      "percent_by_commits": 2.5718000753775647
+    },
+    {
+      "name": "SQL",
+      "percent": 2.230181363290772,
+      "lines": 28653,
+      "commits": 343,
+      "percent_by_lines": 2.122222790064149,
+      "percent_by_commits": 1.927844350345244
+    },
+    {
+      "name": "Ruby",
+      "percent": 1.5124777656931225,
+      "lines": 13867,
+      "commits": 194,
+      "percent_by_lines": 1.0270779126032021,
+      "percent_by_commits": 2.36946032320818
+    },
+    {
+      "name": "Java",
+      "percent": 1.369635155907227,
+      "lines": 10632,
+      "commits": 121,
+      "percent_by_lines": 0.7874733083433508,
+      "percent_by_commits": 1.4864580806855858
+    },
+    {
+      "name": "Rust",
+      "percent": 0.5674318879041184,
+      "lines": 15566,
+      "commits": 30,
+      "percent_by_lines": 1.1529166213010344,
+      "percent_by_commits": 0.3715170278637771
+    },
+    {
+      "name": "Astro",
+      "percent": 0.5113694440737552,
+      "lines": 3704,
+      "commits": 77,
+      "percent_by_lines": 0.2743417169021606,
+      "percent_by_commits": 0.6655344451811381
+    },
+    {
+      "name": "Liquid",
+      "percent": 0.41695734719641825,
+      "lines": 4368,
+      "commits": 42,
+      "percent_by_lines": 0.32352176550449174,
+      "percent_by_commits": 0.4629646977076031
+    },
+    {
+      "name": "Vim Script",
+      "percent": 0.3717552162097855,
+      "lines": 13691,
+      "commits": 42,
+      "percent_by_lines": 1.0140422370700541,
+      "percent_by_commits": 0.4654983910611816
+    },
+    {
+      "name": "Elixir",
+      "percent": 0.34230443183979126,
+      "lines": 4860,
+      "commits": 31,
+      "percent_by_lines": 0.359962403926701,
+      "percent_by_commits": 0.32844512120036023
+    },
+    {
+      "name": "Protocol Buffer",
+      "percent": 0.29277621692870986,
+      "lines": 464,
+      "commits": 46,
+      "percent_by_lines": 0.0343667809510266,
+      "percent_by_commits": 0.5696594427244586
+    },
+    {
+      "name": "C#",
+      "percent": 0.23962937647256255,
+      "lines": 5718,
+      "commits": 19,
+      "percent_by_lines": 0.42351132215079756,
+      "percent_by_commits": 0.2291894448032525
+    },
+    {
+      "name": "Lua",
+      "percent": 0.1417798545095658,
+      "lines": 9543,
+      "commits": 11,
+      "percent_by_lines": 0.7068150659819974,
+      "percent_by_commits": 0.13622291021671767
+    },
+    {
+      "name": "Kotlin",
+      "percent": 0.10025022185540866,
+      "lines": 1592,
+      "commits": 16,
+      "percent_by_lines": 0.11791361050438436,
+      "percent_by_commits": 0.10054688979749174
+    },
+    {
+      "name": "Vue",
+      "percent": 0.08530799865982193,
+      "lines": 562,
+      "commits": 6,
+      "percent_by_lines": 0.041625282100165834,
+      "percent_by_commits": 0.07217004448838363
+    },
+    {
+      "name": "Objective-C",
+      "percent": 0.035506532118681426,
+      "lines": 2493,
+      "commits": 2,
+      "percent_by_lines": 0.18464738127351144,
+      "percent_by_commits": 0.020094225333153873
+    },
+    {
+      "name": "C++",
+      "percent": 0.029222715529351143,
+      "lines": 544,
+      "commits": 5,
+      "percent_by_lines": 0.040292088011548426,
+      "percent_by_commits": 0.02696516813554907
+    },
+    {
+      "name": "C",
+      "percent": 0.01350641725913657,
+      "lines": 729,
+      "commits": 4,
+      "percent_by_lines": 0.05399436058900515,
+      "percent_by_commits": 0.007686790812019092
+    },
+    {
+      "name": "GraphQL",
+      "percent": 0.012267747909171714,
+      "lines": 251,
+      "commits": 5,
+      "percent_by_lines": 0.01859065090238723,
+      "percent_by_commits": 0.011665152949284767
+    },
+    {
+      "name": "Scala",
+      "percent": 0.0023182061739836133,
+      "lines": 1,
+      "commits": 1,
+      "percent_by_lines": 7.406633825652284e-05,
+      "percent_by_commits": 0.012383900928792579
+    }
+  ],
+  "repos_failed": 0,
+  "layers": {
+    "window_days": 90,
+    "commits": 2754,
+    "percent": {
+      "Systems Design": 11.976438577840247,
+      "Infra": 1.0217521786799615,
+      "DevOps": 1.4898348085449773,
+      "Data": 7.1623509385764805,
+      "AI": 44.66291020202581,
+      "Backend": 54.128707049768494,
+      "Frontend": 23.30146051638276
+    },
+    "commits_by_layer": {
+      "Systems Design": 445,
+      "Infra": 112,
+      "DevOps": 126,
+      "Data": 272,
+      "AI": 1306,
+      "Backend": 1629,
+      "Frontend": 886
+    }
+  }
+}
